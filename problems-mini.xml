@@ -1,0 +1,123 @@
+<Problems>
+  <Problem id="0" type="coauthors">
+    <Author>https://zbmath.org/authors/?q=ai%3Asantoya-h.michael-a</Author>
+  </Problem>
+  <Problem id="1" type="coauthors">
+    <Author>https://zbmath.org/authors/?q=ai%3Apeng.lizhong</Author>
+  </Problem>
+  <Problem id="2" type="coauthors">
+    <Author>https://zbmath.org/authors/?q=ai%3Aricci.fulvio.1</Author>
+  </Problem>
+  <Problem id="3" type="coauthors">
+    <Author>https://zbmath.org/authors/?q=ai%3Ayakubovich.dmitry-v</Author>
+  </Problem>
+  <Problem id="4" type="coauthors">
+    <Author>https://zbmath.org/authors/?q=ai%3Achen.falai</Author>
+  </Problem>
+  <Problem id="5" type="coauthors">
+    <Author>https://zbmath.org/authors/?q=ai%3Ahedayatian.karim</Author>
+  </Problem>
+  <Problem id="6" type="coauthors">
+    <Author>https://zbmath.org/authors/?q=ai%3Abyrne.charles-jun</Author>
+  </Problem>
+  <Problem id="7" type="coauthors">
+    <Author>https://zbmath.org/authors/?q=ai%3Atodorov.ivan-g</Author>
+  </Problem>
+  <Problem id="8" type="coauthors">
+    <Author>https://zbmath.org/authors/?q=ai%3Aessen.matts-raguel</Author>
+  </Problem>
+  <Problem id="9" type="coauthors">
+    <Author>https://zbmath.org/authors/?q=ai%3Avillegas-vallecillos.moises</Author>
+  </Problem>
+  <Problem id="10" type="msc-intersection">
+    <Classification>https://zbmath.org/classification/?q=cc%3A47L</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A47A20</Classification>
+  </Problem>
+  <Problem id="11" type="msc-intersection">
+    <Classification>https://zbmath.org/classification/?q=cc%3A47A</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A41</Classification>
+  </Problem>
+  <Problem id="12" type="msc-intersection">
+    <Classification>https://zbmath.org/classification/?q=cc%3A46J</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A46K50</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A47L</Classification>
+  </Problem>
+  <Problem id="13" type="msc-intersection">
+    <Classification>https://zbmath.org/classification/?q=cc%3A35B</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A46J</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A43A</Classification>
+  </Problem>
+  <Problem id="14" type="msc-intersection">
+    <Classification>https://zbmath.org/classification/?q=cc%3A32</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A47B35</Classification>
+  </Problem>
+  <Problem id="15" type="msc-intersection">
+    <Classification>https://zbmath.org/classification/?q=cc%3A47A</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A46J05</Classification>
+  </Problem>
+  <Problem id="16" type="msc-intersection">
+    <Classification>https://zbmath.org/classification/?q=cc%3A46J</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A28A</Classification>
+  </Problem>
+  <Problem id="17" type="msc-intersection">
+    <Classification>https://zbmath.org/classification/?q=cc%3A30</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A46J10</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A32</Classification>
+  </Problem>
+  <Problem id="18" type="msc-intersection">
+    <Classification>https://zbmath.org/classification/?q=cc%3A28A35</Classification>
+  </Problem>
+  <Problem id="19" type="msc-intersection">
+    <Classification>https://zbmath.org/classification/?q=cc%3A22D99</Classification>
+  </Problem>
+  <Problem id="20" type="top-authors">
+    <Keyword>https://zbmath.org/?q=ut%3Auniform+algebra</Keyword>
+    <BeforeYear>2012</BeforeYear>
+    <AfterYear>1981</AfterYear>
+  </Problem>
+  <Problem id="21" type="top-authors">
+    <Keyword>https://zbmath.org/?q=ut%3Aspectrum</Keyword>
+    <BeforeYear>2018</BeforeYear>
+    <AfterYear>1981</AfterYear>
+  </Problem>
+  <Problem id="22" type="top-authors">
+    <Keyword>https://zbmath.org/?q=ut%3ABanach+algebras</Keyword>
+    <BeforeYear>2017</BeforeYear>
+    <AfterYear>1978</AfterYear>
+  </Problem>
+  <Problem id="23" type="top-authors">
+    <Keyword>https://zbmath.org/?q=ut%3Ainvariant+subspaces</Keyword>
+    <BeforeYear>2018</BeforeYear>
+    <AfterYear>1978</AfterYear>
+  </Problem>
+  <Problem id="24" type="top-authors">
+    <Keyword>https://zbmath.org/?q=ut%3ABergman+space</Keyword>
+    <BeforeYear>2010</BeforeYear>
+    <AfterYear>1984</AfterYear>
+  </Problem>
+  <Problem id="25" type="top-authors">
+    <Keyword>https://zbmath.org/?q=ut%3AShilov+boundary</Keyword>
+    <BeforeYear>2007</BeforeYear>
+    <AfterYear>1977</AfterYear>
+  </Problem>
+  <Problem id="26" type="top-authors">
+    <Keyword>https://zbmath.org/?q=ut%3ABanach+algebra</Keyword>
+    <BeforeYear>2022</BeforeYear>
+    <AfterYear>1976</AfterYear>
+  </Problem>
+  <Problem id="27" type="top-authors">
+    <Keyword>https://zbmath.org/?q=ut%3AHardy+space</Keyword>
+    <BeforeYear>2010</BeforeYear>
+    <AfterYear>1984</AfterYear>
+  </Problem>
+  <Problem id="28" type="top-authors">
+    <Keyword>https://zbmath.org/?q=ut%3Amaximal+ideal+space</Keyword>
+    <BeforeYear>2016</BeforeYear>
+    <AfterYear>1978</AfterYear>
+  </Problem>
+  <Problem id="29" type="top-authors">
+    <Keyword>https://zbmath.org/?q=ut%3Ainvariant+subspace</Keyword>
+    <BeforeYear>2019</BeforeYear>
+    <AfterYear>1981</AfterYear>
+  </Problem>
+</Problems>
